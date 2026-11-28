@@ -38,7 +38,7 @@
                 "id": 341102081,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-27T05:11:52Z",
+                "last_commit": "2026-11-28T14:46:16Z",
                 "open_issues": 29,
                 "owner": "Quamolit",
                 "repo": "quamolit",
@@ -222,8 +222,8 @@
                 "id": 41630938,
                 "language": "Clojure",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-27T08:40:03Z",
-                "open_issues": 23,
+                "last_commit": "2026-11-27T23:37:35Z",
+                "open_issues": 21,
                 "owner": "replikativ",
                 "repo": "konserve",
                 "stars": 320,
@@ -2395,7 +2395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:53:52.766Z",
+    "last_updated": "2026-11-28T14:49:13.949Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community driven list of ClojureScript frameworks, libraries and wrappers.",
