@@ -222,8 +222,8 @@
                 "id": 41630938,
                 "language": "Clojure",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-27T23:37:35Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-29T07:41:03Z",
+                "open_issues": 20,
                 "owner": "replikativ",
                 "repo": "konserve",
                 "stars": 320,
@@ -1959,7 +1959,7 @@
                 "open_issues": 9,
                 "owner": "clojure",
                 "repo": "clojurescript",
-                "stars": 9390,
+                "stars": 9391,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:56:56.515Z"
@@ -2087,7 +2087,7 @@
                 "open_issues": 23,
                 "owner": "day8",
                 "repo": "re-frame",
-                "stars": 5543,
+                "stars": 5544,
                 "topics": [
                   "clojurescript",
                   "re-frame",
@@ -2348,7 +2348,7 @@
                 "open_issues": 2,
                 "owner": "taoensso",
                 "repo": "sente",
-                "stars": 1793,
+                "stars": 1792,
                 "topics": [
                   "ajax",
                   "async",
@@ -2395,7 +2395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:49:13.949Z",
+    "last_updated": "2026-11-29T14:49:27.850Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community driven list of ClojureScript frameworks, libraries and wrappers.",
