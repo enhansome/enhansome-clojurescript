@@ -38,7 +38,7 @@
                 "id": 341102081,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-28T14:46:16Z",
+                "last_commit": "2026-11-30T06:58:17Z",
                 "open_issues": 29,
                 "owner": "Quamolit",
                 "repo": "quamolit",
@@ -199,7 +199,7 @@
                 "open_issues": 76,
                 "owner": "tonsky",
                 "repo": "datascript",
-                "stars": 5798,
+                "stars": 5797,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -222,7 +222,7 @@
                 "id": 41630938,
                 "language": "Clojure",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-29T07:41:03Z",
+                "last_commit": "2026-11-29T16:52:41Z",
                 "open_issues": 20,
                 "owner": "replikativ",
                 "repo": "konserve",
@@ -331,7 +331,7 @@
                 "open_issues": 43,
                 "owner": "thheller",
                 "repo": "shadow-cljs",
-                "stars": 2410,
+                "stars": 2411,
                 "topics": [
                   "cljs",
                   "clojurescript",
@@ -811,7 +811,7 @@
                 "open_issues": 48,
                 "owner": "weavejester",
                 "repo": "codox",
-                "stars": 687,
+                "stars": 688,
                 "topics": [
                   "clojure",
                   "docs-generator",
@@ -1959,7 +1959,7 @@
                 "open_issues": 9,
                 "owner": "clojure",
                 "repo": "clojurescript",
-                "stars": 9391,
+                "stars": 9392,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:56:56.515Z"
@@ -2087,7 +2087,7 @@
                 "open_issues": 23,
                 "owner": "day8",
                 "repo": "re-frame",
-                "stars": 5544,
+                "stars": 5545,
                 "topics": [
                   "clojurescript",
                   "re-frame",
@@ -2206,7 +2206,7 @@
                 "open_issues": 16,
                 "owner": "macchiato-framework",
                 "repo": "macchiato-core",
-                "stars": 385,
+                "stars": 386,
                 "topics": [
                   "clojurescript",
                   "nodejs",
@@ -2395,7 +2395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:49:27.850Z",
+    "last_updated": "2026-11-30T17:55:09.076Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community driven list of ClojureScript frameworks, libraries and wrappers.",
