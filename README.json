@@ -38,7 +38,7 @@
                 "id": 341102081,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-12-01T14:04:43Z",
+                "last_commit": "2026-12-02T15:05:20Z",
                 "open_issues": 29,
                 "owner": "Quamolit",
                 "repo": "quamolit",
@@ -122,7 +122,7 @@
                 "open_issues": 54,
                 "owner": "clj-commons",
                 "repo": "kibit",
-                "stars": 1753,
+                "stars": 1754,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:56:56.515Z"
@@ -222,8 +222,8 @@
                 "id": 41630938,
                 "language": "Clojure",
                 "license": "EPL-1.0",
-                "last_commit": "2026-12-02T00:13:15Z",
-                "open_issues": 21,
+                "last_commit": "2026-12-03T02:25:37Z",
+                "open_issues": 20,
                 "owner": "replikativ",
                 "repo": "konserve",
                 "stars": 320,
@@ -304,7 +304,7 @@
                 "open_issues": 97,
                 "owner": "bhauman",
                 "repo": "lein-figwheel",
-                "stars": 2870,
+                "stars": 2869,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -386,7 +386,7 @@
                 "open_issues": 30,
                 "owner": "bhauman",
                 "repo": "devcards",
-                "stars": 1534,
+                "stars": 1533,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:56:56.515Z"
@@ -1412,7 +1412,7 @@
                 "open_issues": 81,
                 "owner": "omcljs",
                 "repo": "om",
-                "stars": 6613,
+                "stars": 6612,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:56:56.515Z"
@@ -2087,7 +2087,7 @@
                 "open_issues": 23,
                 "owner": "day8",
                 "repo": "re-frame",
-                "stars": 5545,
+                "stars": 5544,
                 "topics": [
                   "clojurescript",
                   "re-frame",
@@ -2135,7 +2135,7 @@
                 "open_issues": 38,
                 "owner": "CoNarrative",
                 "repo": "precept",
-                "stars": 663,
+                "stars": 662,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -2344,7 +2344,7 @@
                 "id": 17054460,
                 "language": "Clojure",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T07:30:26Z",
+                "last_commit": "2026-12-03T04:15:52Z",
                 "open_issues": 2,
                 "owner": "taoensso",
                 "repo": "sente",
@@ -2395,7 +2395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:48:24.370Z",
+    "last_updated": "2026-12-03T05:57:58.986Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community driven list of ClojureScript frameworks, libraries and wrappers.",
